@@ -1,0 +1,50 @@
+﻿country,region,is_headquarters
+Australia,Asia-Pacific,False
+Austria,Europe,False
+Belgium,Europe,False
+Brazil,Americas,False
+Bulgaria,Europe,False
+Canada,Americas,False
+Chile,Americas,False
+China,Asia-Pacific,False
+Croatia,Europe,False
+Czech Republic,Europe,False
+Denmark,Europe,False
+Estonia,Europe,False
+Finland,Europe,False
+France,Europe,False
+Germany,Europe,False
+Hong Kong,Asia-Pacific,False
+Hungary,Europe,False
+India,Asia-Pacific,True
+Ireland,Europe,False
+Italy,Europe,False
+Japan,Asia-Pacific,False
+Latvia,Europe,False
+Liechtenstein,Europe,False
+Lithuania,Europe,False
+Luxembourg,Europe,False
+Malaysia,Asia-Pacific,False
+Mauritius,Middle East & Africa,False
+Mexico,Americas,False
+Netherlands,Europe,False
+New Zealand,Asia-Pacific,False
+Norway,Europe,False
+Peru,Americas,False
+Philippines,Asia-Pacific,False
+Poland,Europe,False
+Portugal,Europe,False
+Romania,Europe,False
+Russia,Europe,False
+Singapore,Asia-Pacific,False
+Slovakia,Europe,False
+Slovenia,Europe,False
+South Africa,Middle East & Africa,False
+South Korea,Asia-Pacific,False
+Spain,Europe,False
+Sweden,Europe,False
+Switzerland,Europe,False
+Taiwan,Asia-Pacific,False
+United Arab Emirates,Middle East & Africa,False
+United Kingdom,Europe,False
+United States,Americas,False

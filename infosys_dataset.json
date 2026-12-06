@@ -1,0 +1,1519 @@
+{
+ "company": {
+  "name": "Infosys Limited",
+  "founded": 1981,
+  "headquarters": "Bengaluru, India",
+  "website": "https://www.infosys.com",
+  "tagline": "Global leader in AI-first business consulting and technology services",
+  "listings": [
+   "NSE",
+   "BSE",
+   "NYSE (INFY)"
+  ],
+  "industry": "IT Services & Consulting",
+  "linkedin": "https://www.linkedin.com/company/infosys",
+  "x": "https://www.x.com/infosys",
+  "facebook": "https://www.facebook.com/Infosys",
+  "youtube": "https://www.youtube.com/user/Infosys",
+  "kpis": {
+   "as_of": "Q2 FY27 (quarter ended 30 Sep 2026)",
+   "headcount": 332542,
+   "revenue_inr_crore": 49244,
+   "revenue_usd_million": 5145,
+   "net_profit_inr_crore": 7823,
+   "operating_margin_pct": 21.0,
+   "ai_revenue_share_pct": 10.5,
+   "large_deal_tcv_usd_billion": 5.2,
+   "attrition_pct": 12.7,
+   "women_workforce_pct": 39.8,
+   "fy27_cc_growth_guidance": "1-2%",
+   "interim_dividend_inr": 26
+  },
+  "summary": "Infosys Limited, founded in 1981 and headquartered in Bengaluru, India, is a global IT services and consulting company listed on NSE, BSE and NYSE. As of Q2 FY27 (quarter ended 30 Sep 2026) it employed 332,542 people, reported quarterly revenue of Rs 49,244 crore (US$ 5,145 million) at a 21.0% operating margin, with AI contributing 10.5% of revenue. Ashiss Kumar Dash succeeds CEO Salil Parekh on 1 April 2027."
+ },
+ "people": [
+  {
+   "id": 1,
+   "name": "Salil Parekh",
+   "designation": "Chief Executive Officer & Managing Director",
+   "function": "CEO & Top Management",
+   "level": "C-Suite",
+   "bodies": "Executive Committee + Board of Directors",
+   "is_founder": false,
+   "profile_url": "https://www.infosys.com/about/management-profiles/salil-parekh.html",
+   "linkedin_url": null,
+   "linkedin_search_url": "https://www.linkedin.com/search/results/people/?keywords=Salil%20Parekh%20Infosys",
+   "bio": "Salil Parekh has been Chief Executive Officer and Managing Director since January 2018. Earlier, he was a member of the Group Executive Board at Capgemini, where he held several leadership positions for 25 years. He was also Chairman of Capgemini's North America Executive Council. He is a member of the National Council of the Confederation of Indian Industry (CII). He will complete his second term on March 31, 2027.",
+   "extraction_method": "rule-based",
+   "previous_employer": "Capgemini",
+   "qualification": null,
+   "years_experience": null,
+   "tenure_note": "since January 2018",
+   "summary": "Salil Parekh is Chief Executive Officer & Managing Director at Infosys (Executive Committee + Board of Directors). Previously at Capgemini."
+  },
+  {
+   "id": 2,
+   "name": "Ashiss Kumar Dash",
+   "designation": "CEO Designate",
+   "function": "CEO & Top Management",
+   "level": "C-Suite",
+   "bodies": "Executive Committee",
+   "is_founder": false,
+   "profile_url": "https://www.infosys.com/about/management-profiles/ashiss-kumar-dash.html",
+   "linkedin_url": null,
+   "linkedin_search_url": "https://www.linkedin.com/search/results/people/?keywords=Ashiss%20Kumar%20Dash%20Infosys",
+   "bio": "Ashiss Kumar Dash was appointed CEO Designate on July 23, 2026 and will take over as Managing Director and CEO on April 1, 2027 for a five-year term. An Infosys veteran of about 30 years, he previously served as Executive Vice President and Global Head - Services, Utilities & Enterprise Sustainability.",
+   "extraction_method": "rule-based",
+   "previous_employer": null,
+   "qualification": null,
+   "years_experience": "about 30 years",
+   "tenure_note": null,
+   "summary": "Ashiss Kumar Dash is CEO Designate at Infosys (Executive Committee). Experience: about 30 years."
+  },
+  {
+   "id": 3,
+   "name": "Anand Swaminathan",
+   "designation": "EVP & Global Head - Communications, Media & Technology",
+   "function": "Industry Business Unit",
+   "level": "EVP",
+   "bodies": "Executive Committee",
+   "is_founder": false,
+   "profile_url": "https://www.infosys.com/about/management-profiles/anand-swaminathan.html",
+   "linkedin_url": null,
+   "linkedin_search_url": "https://www.linkedin.com/search/results/people/?keywords=Anand%20Swaminathan%20Infosys",
+   "bio": null,
+   "extraction_method": "no bio collected",
+   "previous_employer": null,
+   "qualification": null,
+   "years_experience": null,
+   "tenure_note": null,
+   "summary": "Anand Swaminathan is EVP & Global Head - Communications, Media & Technology at Infosys (Executive Committee)."
+  },
+  {
+   "id": 4,
+   "name": "Arun Hoskere",
+   "designation": "EVP & Global Head - Business Strategy, Planning & Operations",
+   "function": "Strategy & Operations",
+   "level": "EVP",
+   "bodies": "Executive Committee",
+   "is_founder": false,
+   "profile_url": "https://www.infosys.com/about/management-profiles/arun-hoskere.html",
+   "linkedin_url": null,
+   "linkedin_search_url": "https://www.linkedin.com/search/results/people/?keywords=Arun%20Hoskere%20Infosys",
+   "bio": null,
+   "extraction_method": "no bio collected",
+   "previous_employer": null,
+   "qualification": null,
+   "years_experience": null,
+   "tenure_note": null,
+   "summary": "Arun Hoskere is EVP & Global Head - Business Strategy, Planning & Operations at Infosys (Executive Committee)."
+  },
+  {
+   "id": 5,
+   "name": "Dennis Gada",
+   "designation": "EVP & Global Head - Banking & Financial Services",
+   "function": "Industry Business Unit",
+   "level": "EVP",
+   "bodies": "Executive Committee",
+   "is_founder": false,
+   "profile_url": "https://www.infosys.com/about/management-profiles/dennis-gada.html",
+   "linkedin_url": null,
+   "linkedin_search_url": "https://www.linkedin.com/search/results/people/?keywords=Dennis%20Gada%20Infosys",
+   "bio": "Dennis Gada is the Executive Vice President and Global Head of Banking & Financial Services at Infosys. He leads the largest business unit within Infosys.",
+   "extraction_method": "rule-based",
+   "previous_employer": null,
+   "qualification": null,
+   "years_experience": null,
+   "tenure_note": null,
+   "summary": "Dennis Gada is EVP & Global Head - Banking & Financial Services at Infosys (Executive Committee)."
+  },
+  {
+   "id": 6,
+   "name": "Dinesh Rao",
+   "designation": "EVP & Chief Delivery Officer",
+   "function": "Delivery",
+   "level": "EVP",
+   "bodies": "Executive Committee",
+   "is_founder": false,
+   "profile_url": "https://www.infosys.com/about/management-profiles/dinesh-rao.html",
+   "linkedin_url": null,
+   "linkedin_search_url": "https://www.linkedin.com/search/results/people/?keywords=Dinesh%20Rao%20Infosys",
+   "bio": null,
+   "extraction_method": "no bio collected",
+   "previous_employer": null,
+   "qualification": null,
+   "years_experience": null,
+   "tenure_note": null,
+   "summary": "Dinesh Rao is EVP & Chief Delivery Officer at Infosys (Executive Committee)."
+  },
+  {
+   "id": 7,
+   "name": "Inderpreet Sawhney",
+   "designation": "Chief Legal Officer & Chief Compliance Officer",
+   "function": "Legal & Compliance",
+   "level": "C-Suite",
+   "bodies": "Executive Committee",
+   "is_founder": false,
+   "profile_url": "https://www.infosys.com/about/management-profiles/inderpreet-sawhney.html",
+   "linkedin_url": null,
+   "linkedin_search_url": "https://www.linkedin.com/search/results/people/?keywords=Inderpreet%20Sawhney%20Infosys",
+   "bio": "Inderpreet Sawhney has been General Counsel and Compliance Officer since July 2017. He is now Chief Legal Officer & Chief Compliance Officer.",
+   "extraction_method": "rule-based",
+   "previous_employer": null,
+   "qualification": null,
+   "years_experience": null,
+   "tenure_note": "since July 2017",
+   "summary": "Inderpreet Sawhney is Chief Legal Officer & Chief Compliance Officer at Infosys (Executive Committee)."
+  },
+  {
+   "id": 8,
+   "name": "Jasmeet Singh",
+   "designation": "EVP & Global Head - Manufacturing",
+   "function": "Industry Business Unit",
+   "level": "EVP",
+   "bodies": "Executive Committee",
+   "is_founder": false,
+   "profile_url": "https://www.infosys.com/about/management-profiles/jasmeet-singh.html",
+   "linkedin_url": null,
+   "linkedin_search_url": "https://www.linkedin.com/search/results/people/?keywords=Jasmeet%20Singh%20Infosys",
+   "bio": null,
+   "extraction_method": "no bio collected",
+   "previous_employer": null,
+   "qualification": null,
+   "years_experience": null,
+   "tenure_note": null,
+   "summary": "Jasmeet Singh is EVP & Global Head - Manufacturing at Infosys (Executive Committee)."
+  },
+  {
+   "id": 9,
+   "name": "Jayesh Sanghrajka",
+   "designation": "Chief Financial Officer",
+   "function": "Finance",
+   "level": "C-Suite",
+   "bodies": "Executive Committee",
+   "is_founder": false,
+   "profile_url": "https://www.infosys.com/about/management-profiles/jayesh-sanghrajka.html",
+   "linkedin_url": null,
+   "linkedin_search_url": "https://www.linkedin.com/search/results/people/?keywords=Jayesh%20Sanghrajka%20Infosys",
+   "bio": "Jayesh Sanghrajka took over as Group CFO on April 1, 2024. He was Executive Vice President and Deputy CFO and interim CFO from November 2018 to March 2019. He is a Chartered Accountant with over 25 years of experience, including over 18 years at Infosys across two stints.",
+   "extraction_method": "rule-based",
+   "previous_employer": null,
+   "qualification": "Chartered Accountant",
+   "years_experience": "over 25 years",
+   "tenure_note": "since November 2018",
+   "summary": "Jayesh Sanghrajka is Chief Financial Officer at Infosys (Executive Committee). Qualification: Chartered Accountant. Experience: over 25 years."
+  },
+  {
+   "id": 10,
+   "name": "Karmesh Vaswani",
+   "designation": "EVP & Global Head – Consumer Goods & Tech, Retail and Logistics",
+   "function": "Industry Business Unit",
+   "level": "EVP",
+   "bodies": "Executive Committee",
+   "is_founder": false,
+   "profile_url": "https://www.infosys.com/about/management-profiles/karmesh-vaswani.html",
+   "linkedin_url": null,
+   "linkedin_search_url": "https://www.linkedin.com/search/results/people/?keywords=Karmesh%20Vaswani%20Infosys",
+   "bio": "Karmesh Vaswani partners strategically with the Executive Board leadership teams of enterprise clients to plan and implement next generation business, digital and technology capabilities.",
+   "extraction_method": "rule-based",
+   "previous_employer": null,
+   "qualification": null,
+   "years_experience": null,
+   "tenure_note": null,
+   "summary": "Karmesh Vaswani is EVP & Global Head – Consumer Goods & Tech, Retail and Logistics at Infosys (Executive Committee)."
+  },
+  {
+   "id": 11,
+   "name": "Mitrankur (Mit) Majumdar",
+   "designation": "EVP & Global Head - Services, Utilities, Resources and Energy",
+   "function": "Industry Business Unit",
+   "level": "EVP",
+   "bodies": "Executive Committee",
+   "is_founder": false,
+   "profile_url": "https://www.infosys.com/about/management-profiles/mitrankur-majumdar.html",
+   "linkedin_url": null,
+   "linkedin_search_url": "https://www.linkedin.com/search/results/people/?keywords=Mitrankur%20%28Mit%29%20Majumdar%20Infosys",
+   "bio": null,
+   "extraction_method": "no bio collected",
+   "previous_employer": null,
+   "qualification": null,
+   "years_experience": null,
+   "tenure_note": null,
+   "summary": "Mitrankur (Mit) Majumdar is EVP & Global Head - Services, Utilities, Resources and Energy at Infosys (Executive Committee)."
+  },
+  {
+   "id": 12,
+   "name": "Satish H. C.",
+   "designation": "EVP & Chief Delivery Officer",
+   "function": "Delivery",
+   "level": "EVP",
+   "bodies": "Executive Committee",
+   "is_founder": false,
+   "profile_url": "https://www.infosys.com/about/management-profiles/satish-h-c.html",
+   "linkedin_url": null,
+   "linkedin_search_url": "https://www.linkedin.com/search/results/people/?keywords=Satish%20H.%20C.%20Infosys",
+   "bio": null,
+   "extraction_method": "no bio collected",
+   "previous_employer": null,
+   "qualification": null,
+   "years_experience": null,
+   "tenure_note": null,
+   "summary": "Satish H. C. is EVP & Chief Delivery Officer at Infosys (Executive Committee)."
+  },
+  {
+   "id": 13,
+   "name": "Shaji Mathew",
+   "designation": "Chief Human Resources Officer",
+   "function": "Human Resources",
+   "level": "C-Suite",
+   "bodies": "Executive Committee",
+   "is_founder": false,
+   "profile_url": "https://www.infosys.com/about/management-profiles/shaji-mathew.html",
+   "linkedin_url": null,
+   "linkedin_search_url": "https://www.linkedin.com/search/results/people/?keywords=Shaji%20Mathew%20Infosys",
+   "bio": "Shaji Mathew has been Human Resources Officer since March 2023 and is now Chief Human Resources Officer. Earlier designation: Group Head, Human Resource Development.",
+   "extraction_method": "rule-based",
+   "previous_employer": null,
+   "qualification": null,
+   "years_experience": null,
+   "tenure_note": "since March 2023",
+   "summary": "Shaji Mathew is Chief Human Resources Officer at Infosys (Executive Committee)."
+  },
+  {
+   "id": 14,
+   "name": "Sumit Virmani",
+   "designation": "EVP & Chief Marketing Officer",
+   "function": "Marketing",
+   "level": "C-Suite",
+   "bodies": "Executive Committee",
+   "is_founder": false,
+   "profile_url": "https://www.infosys.com/about/management-profiles/sumit-virmani.html",
+   "linkedin_url": null,
+   "linkedin_search_url": "https://www.linkedin.com/search/results/people/?keywords=Sumit%20Virmani%20Infosys",
+   "bio": "Sumit Virmani is Executive Vice President & Chief Marketing Officer. He has been in a Sales & Marketing role since April 2021.",
+   "extraction_method": "rule-based",
+   "previous_employer": null,
+   "qualification": null,
+   "years_experience": null,
+   "tenure_note": "since April 2021",
+   "summary": "Sumit Virmani is EVP & Chief Marketing Officer at Infosys (Executive Committee)."
+  },
+  {
+   "id": 15,
+   "name": "Nandan M. Nilekani",
+   "designation": "Co-founder and Chairman of the Board",
+   "function": "Board Leadership",
+   "level": "Board",
+   "bodies": "Board of Directors",
+   "is_founder": true,
+   "profile_url": "https://www.infosys.com/about/management-profiles/nandan-nilekani.html",
+   "linkedin_url": null,
+   "linkedin_search_url": "https://www.linkedin.com/search/results/people/?keywords=Nandan%20M.%20Nilekani%20Infosys",
+   "bio": "Nandan M. Nilekani is a co-founder of Infosys and Chairman of the Board. He was formerly CEO and co-chairman. He holds about 2.48% of the company.",
+   "extraction_method": "rule-based",
+   "previous_employer": null,
+   "qualification": null,
+   "years_experience": null,
+   "tenure_note": null,
+   "summary": "Nandan M. Nilekani is Co-founder and Chairman of the Board at Infosys (Board of Directors)."
+  },
+  {
+   "id": 16,
+   "name": "Nitin Paranjpe",
+   "designation": "Vice Chairman and Independent Director",
+   "function": "Board Leadership",
+   "level": "Board",
+   "bodies": "Board of Directors",
+   "is_founder": false,
+   "profile_url": "https://www.infosys.com/about/management-profiles/nitin-paranjpe.html",
+   "linkedin_url": null,
+   "linkedin_search_url": "https://www.linkedin.com/search/results/people/?keywords=Nitin%20Paranjpe%20Infosys",
+   "bio": "Nitin Paranjpe is Vice Chairman and Independent Director of the Board.",
+   "extraction_method": "rule-based",
+   "previous_employer": null,
+   "qualification": null,
+   "years_experience": null,
+   "tenure_note": null,
+   "summary": "Nitin Paranjpe is Vice Chairman and Independent Director at Infosys (Board of Directors)."
+  },
+  {
+   "id": 17,
+   "name": "D. Sundaram",
+   "designation": "Lead Independent Director",
+   "function": "Board Leadership",
+   "level": "Board",
+   "bodies": "Board of Directors",
+   "is_founder": false,
+   "profile_url": "https://www.infosys.com/about/management-profiles/d-sundaram.html",
+   "linkedin_url": null,
+   "linkedin_search_url": "https://www.linkedin.com/search/results/people/?keywords=D.%20Sundaram%20Infosys",
+   "bio": "D. Sundaram is the Lead Independent Director of the Board.",
+   "extraction_method": "rule-based",
+   "previous_employer": null,
+   "qualification": null,
+   "years_experience": null,
+   "tenure_note": null,
+   "summary": "D. Sundaram is Lead Independent Director at Infosys (Board of Directors)."
+  },
+  {
+   "id": 18,
+   "name": "Bobby Parikh",
+   "designation": "Independent Director",
+   "function": "Independent Director",
+   "level": "Board",
+   "bodies": "Board of Directors",
+   "is_founder": false,
+   "profile_url": "https://www.infosys.com/about/management-profiles/bobby-parikh.html",
+   "linkedin_url": null,
+   "linkedin_search_url": "https://www.linkedin.com/search/results/people/?keywords=Bobby%20Parikh%20Infosys",
+   "bio": "Bobby Parikh is an Independent Director of the Board.",
+   "extraction_method": "rule-based",
+   "previous_employer": null,
+   "qualification": null,
+   "years_experience": null,
+   "tenure_note": null,
+   "summary": "Bobby Parikh is Independent Director at Infosys (Board of Directors)."
+  },
+  {
+   "id": 19,
+   "name": "Chitra Nayak",
+   "designation": "Independent Director",
+   "function": "Independent Director",
+   "level": "Board",
+   "bodies": "Board of Directors",
+   "is_founder": false,
+   "profile_url": "https://www.infosys.com/about/management-profiles/chitra-nayak.html",
+   "linkedin_url": null,
+   "linkedin_search_url": "https://www.linkedin.com/search/results/people/?keywords=Chitra%20Nayak%20Infosys",
+   "bio": null,
+   "extraction_method": "no bio collected",
+   "previous_employer": null,
+   "qualification": null,
+   "years_experience": null,
+   "tenure_note": null,
+   "summary": "Chitra Nayak is Independent Director at Infosys (Board of Directors)."
+  },
+  {
+   "id": 20,
+   "name": "Govind Iyer",
+   "designation": "Independent Director",
+   "function": "Independent Director",
+   "level": "Board",
+   "bodies": "Board of Directors",
+   "is_founder": false,
+   "profile_url": "https://www.infosys.com/about/management-profiles/govind-iyer.html",
+   "linkedin_url": null,
+   "linkedin_search_url": "https://www.linkedin.com/search/results/people/?keywords=Govind%20Iyer%20Infosys",
+   "bio": null,
+   "extraction_method": "no bio collected",
+   "previous_employer": null,
+   "qualification": null,
+   "years_experience": null,
+   "tenure_note": null,
+   "summary": "Govind Iyer is Independent Director at Infosys (Board of Directors)."
+  },
+  {
+   "id": 21,
+   "name": "Helene Auriol Potier",
+   "designation": "Independent Director",
+   "function": "Independent Director",
+   "level": "Board",
+   "bodies": "Board of Directors",
+   "is_founder": false,
+   "profile_url": "https://www.infosys.com/about/management-profiles/helene-auriol-potier.html",
+   "linkedin_url": null,
+   "linkedin_search_url": "https://www.linkedin.com/search/results/people/?keywords=Helene%20Auriol%20Potier%20Infosys",
+   "bio": null,
+   "extraction_method": "no bio collected",
+   "previous_employer": null,
+   "qualification": null,
+   "years_experience": null,
+   "tenure_note": null,
+   "summary": "Helene Auriol Potier is Independent Director at Infosys (Board of Directors)."
+  },
+  {
+   "id": 22,
+   "name": "Diane Enberg Jurgens",
+   "designation": "Independent Director",
+   "function": "Independent Director",
+   "level": "Board",
+   "bodies": "Board of Directors",
+   "is_founder": false,
+   "profile_url": "https://www.infosys.com/about/management-profiles/diane-enberg-jurgens.html",
+   "linkedin_url": null,
+   "linkedin_search_url": "https://www.linkedin.com/search/results/people/?keywords=Diane%20Enberg%20Jurgens%20Infosys",
+   "bio": null,
+   "extraction_method": "no bio collected",
+   "previous_employer": null,
+   "qualification": null,
+   "years_experience": null,
+   "tenure_note": null,
+   "summary": "Diane Enberg Jurgens is Independent Director at Infosys (Board of Directors)."
+  }
+ ],
+ "subsidiaries": [
+  {
+   "name": "EdgeVerve Systems",
+   "country": "India",
+   "type": "Software products & platforms",
+   "ownership_pct": 100,
+   "note": "Develops software products offered on-premise or as cloud-hosted platforms",
+   "url": "https://www.edgeverve.com/"
+  },
+  {
+   "name": "Infosys BPM",
+   "country": "India",
+   "type": "Business process management",
+   "ownership_pct": 100,
+   "note": "Set up in April 2002",
+   "url": "https://www.infosysbpm.com/"
+  },
+  {
+   "name": "Infosys Consulting",
+   "country": "Global",
+   "type": "Consulting",
+   "ownership_pct": 100,
+   "note": "Formerly Infosys Lodestone",
+   "url": "https://www.infosys.com/services/consulting.html"
+  },
+  {
+   "name": "Infosys Public Services",
+   "country": "United States",
+   "type": "Public sector services",
+   "ownership_pct": 100,
+   "note": "Serves public sector organizations in the US and Canada",
+   "url": "https://www.infosyspublicservices.com/"
+  },
+  {
+   "name": "Infosys China",
+   "country": "China",
+   "type": "Delivery hub",
+   "ownership_pct": 100,
+   "note": "Headquartered in Shanghai; established 2003",
+   "url": "https://www.infosys.com/cn/"
+  },
+  {
+   "name": "Panaya",
+   "country": "United States",
+   "type": "Automation technology",
+   "ownership_pct": 100,
+   "note": "Acquired 2015 (about US$200M); units in Israel, Germany, Japan, Australia",
+   "url": "https://www.panaya.com"
+  },
+  {
+   "name": "Skava Systems",
+   "country": "India",
+   "type": "Digital experience",
+   "ownership_pct": 100,
+   "note": "Acquired April 2015 (about US$120M)",
+   "url": ""
+  },
+  {
+   "name": "Fluido Oy",
+   "country": "Finland",
+   "type": "Salesforce consulting",
+   "ownership_pct": 100,
+   "note": "Acquired October 2018 (about EUR 65M)",
+   "url": ""
+  },
+  {
+   "name": "Stater N.V.",
+   "country": "Netherlands",
+   "type": "Mortgage services",
+   "ownership_pct": 75,
+   "note": "Acquired April 2019 (about EUR 127.5M)",
+   "url": ""
+  },
+  {
+   "name": "WongDoody",
+   "country": "United States",
+   "type": "Digital experience / creative",
+   "ownership_pct": 100,
+   "note": "Listed in Form 20-F",
+   "url": ""
+  },
+  {
+   "name": "Simplus",
+   "country": "United States",
+   "type": "Salesforce consulting",
+   "ownership_pct": 100,
+   "note": "Acquired March 2020 (Outbox Systems Inc. dba Simplus)",
+   "url": ""
+  },
+  {
+   "name": "Noah Consulting",
+   "country": "United States",
+   "type": "Information management consulting",
+   "ownership_pct": 100,
+   "note": "Listed on Infosys subsidiaries page",
+   "url": ""
+  },
+  {
+   "name": "Danske IT and Support Services India",
+   "country": "India",
+   "type": "Captive IT services",
+   "ownership_pct": 100,
+   "note": "Held 100% as of 31 Mar 2024 (Form 20-F FY2024)",
+   "url": ""
+  },
+  {
+   "name": "Blue Acorn iCi",
+   "country": "United States",
+   "type": "Adobe digital experience",
+   "ownership_pct": 100,
+   "note": "Global Platinum Adobe Partner ('Infosys x Blue Acorn iCi')",
+   "url": ""
+  }
+ ],
+ "partners": [
+  {
+   "name": "Amazon Web Services",
+   "category": "Cloud",
+   "detail": "Global premier consulting and managed services partner"
+  },
+  {
+   "name": "Google Cloud",
+   "category": "Cloud",
+   "detail": "Global premier partner; Google Cloud centre of excellence powered by Infosys Topaz"
+  },
+  {
+   "name": "Microsoft",
+   "category": "Cloud",
+   "detail": "Expanded collaboration on generative AI and Azure"
+  },
+  {
+   "name": "SAP",
+   "category": "Enterprise Applications",
+   "detail": "SAP Global Strategic Services Partner"
+  },
+  {
+   "name": "Oracle",
+   "category": "Enterprise Applications",
+   "detail": "Alliance across life sciences, financial services, CPG, retail and more"
+  },
+  {
+   "name": "Salesforce",
+   "category": "Enterprise Applications",
+   "detail": "Strategic alliance"
+  },
+  {
+   "name": "ServiceNow",
+   "category": "Enterprise Applications",
+   "detail": "Integration of Now Platform with Infosys service management offering"
+  },
+  {
+   "name": "Adobe",
+   "category": "Digital Experience",
+   "detail": "Global Platinum Partner through Infosys x Blue Acorn iCi"
+  },
+  {
+   "name": "IBM",
+   "category": "Cloud",
+   "detail": "Listed on Infosys alliances page"
+  },
+  {
+   "name": "NVIDIA",
+   "category": "AI",
+   "detail": "Infosys Topaz BankingSLM and ITOpsSLM built on NVIDIA AI stack"
+  },
+  {
+   "name": "Intel",
+   "category": "AI",
+   "detail": "AI collaboration cited in public reporting"
+  },
+  {
+   "name": "OpenAI",
+   "category": "AI",
+   "detail": "Listed as an advanced partner on OpenAI's partner directory"
+  }
+ ],
+ "locations": [
+  {
+   "country": "Australia",
+   "region": "Asia-Pacific",
+   "is_headquarters": false
+  },
+  {
+   "country": "Austria",
+   "region": "Europe",
+   "is_headquarters": false
+  },
+  {
+   "country": "Belgium",
+   "region": "Europe",
+   "is_headquarters": false
+  },
+  {
+   "country": "Brazil",
+   "region": "Americas",
+   "is_headquarters": false
+  },
+  {
+   "country": "Bulgaria",
+   "region": "Europe",
+   "is_headquarters": false
+  },
+  {
+   "country": "Canada",
+   "region": "Americas",
+   "is_headquarters": false
+  },
+  {
+   "country": "Chile",
+   "region": "Americas",
+   "is_headquarters": false
+  },
+  {
+   "country": "China",
+   "region": "Asia-Pacific",
+   "is_headquarters": false
+  },
+  {
+   "country": "Croatia",
+   "region": "Europe",
+   "is_headquarters": false
+  },
+  {
+   "country": "Czech Republic",
+   "region": "Europe",
+   "is_headquarters": false
+  },
+  {
+   "country": "Denmark",
+   "region": "Europe",
+   "is_headquarters": false
+  },
+  {
+   "country": "Estonia",
+   "region": "Europe",
+   "is_headquarters": false
+  },
+  {
+   "country": "Finland",
+   "region": "Europe",
+   "is_headquarters": false
+  },
+  {
+   "country": "France",
+   "region": "Europe",
+   "is_headquarters": false
+  },
+  {
+   "country": "Germany",
+   "region": "Europe",
+   "is_headquarters": false
+  },
+  {
+   "country": "Hong Kong",
+   "region": "Asia-Pacific",
+   "is_headquarters": false
+  },
+  {
+   "country": "Hungary",
+   "region": "Europe",
+   "is_headquarters": false
+  },
+  {
+   "country": "India",
+   "region": "Asia-Pacific",
+   "is_headquarters": true
+  },
+  {
+   "country": "Ireland",
+   "region": "Europe",
+   "is_headquarters": false
+  },
+  {
+   "country": "Italy",
+   "region": "Europe",
+   "is_headquarters": false
+  },
+  {
+   "country": "Japan",
+   "region": "Asia-Pacific",
+   "is_headquarters": false
+  },
+  {
+   "country": "Latvia",
+   "region": "Europe",
+   "is_headquarters": false
+  },
+  {
+   "country": "Liechtenstein",
+   "region": "Europe",
+   "is_headquarters": false
+  },
+  {
+   "country": "Lithuania",
+   "region": "Europe",
+   "is_headquarters": false
+  },
+  {
+   "country": "Luxembourg",
+   "region": "Europe",
+   "is_headquarters": false
+  },
+  {
+   "country": "Malaysia",
+   "region": "Asia-Pacific",
+   "is_headquarters": false
+  },
+  {
+   "country": "Mauritius",
+   "region": "Middle East & Africa",
+   "is_headquarters": false
+  },
+  {
+   "country": "Mexico",
+   "region": "Americas",
+   "is_headquarters": false
+  },
+  {
+   "country": "Netherlands",
+   "region": "Europe",
+   "is_headquarters": false
+  },
+  {
+   "country": "New Zealand",
+   "region": "Asia-Pacific",
+   "is_headquarters": false
+  },
+  {
+   "country": "Norway",
+   "region": "Europe",
+   "is_headquarters": false
+  },
+  {
+   "country": "Peru",
+   "region": "Americas",
+   "is_headquarters": false
+  },
+  {
+   "country": "Philippines",
+   "region": "Asia-Pacific",
+   "is_headquarters": false
+  },
+  {
+   "country": "Poland",
+   "region": "Europe",
+   "is_headquarters": false
+  },
+  {
+   "country": "Portugal",
+   "region": "Europe",
+   "is_headquarters": false
+  },
+  {
+   "country": "Romania",
+   "region": "Europe",
+   "is_headquarters": false
+  },
+  {
+   "country": "Russia",
+   "region": "Europe",
+   "is_headquarters": false
+  },
+  {
+   "country": "Singapore",
+   "region": "Asia-Pacific",
+   "is_headquarters": false
+  },
+  {
+   "country": "Slovakia",
+   "region": "Europe",
+   "is_headquarters": false
+  },
+  {
+   "country": "Slovenia",
+   "region": "Europe",
+   "is_headquarters": false
+  },
+  {
+   "country": "South Africa",
+   "region": "Middle East & Africa",
+   "is_headquarters": false
+  },
+  {
+   "country": "South Korea",
+   "region": "Asia-Pacific",
+   "is_headquarters": false
+  },
+  {
+   "country": "Spain",
+   "region": "Europe",
+   "is_headquarters": false
+  },
+  {
+   "country": "Sweden",
+   "region": "Europe",
+   "is_headquarters": false
+  },
+  {
+   "country": "Switzerland",
+   "region": "Europe",
+   "is_headquarters": false
+  },
+  {
+   "country": "Taiwan",
+   "region": "Asia-Pacific",
+   "is_headquarters": false
+  },
+  {
+   "country": "United Arab Emirates",
+   "region": "Middle East & Africa",
+   "is_headquarters": false
+  },
+  {
+   "country": "United Kingdom",
+   "region": "Europe",
+   "is_headquarters": false
+  },
+  {
+   "country": "United States",
+   "region": "Americas",
+   "is_headquarters": false
+  }
+ ],
+ "industries": [
+  {
+   "industry": "Aerospace & Defense",
+   "sector": "Manufacturing & Industrial"
+  },
+  {
+   "industry": "Agriculture",
+   "sector": "Consumer & Retail"
+  },
+  {
+   "industry": "Automotive",
+   "sector": "Manufacturing & Industrial"
+  },
+  {
+   "industry": "Chemical Manufacturing",
+   "sector": "Manufacturing & Industrial"
+  },
+  {
+   "industry": "Communication Services",
+   "sector": "Technology, Media & Telecom"
+  },
+  {
+   "industry": "Consumer Packaged Goods",
+   "sector": "Consumer & Retail"
+  },
+  {
+   "industry": "Education",
+   "sector": "Health, Public & Services"
+  },
+  {
+   "industry": "Engineering Procurement & Construction",
+   "sector": "Manufacturing & Industrial"
+  },
+  {
+   "industry": "Financial Services",
+   "sector": "Financial Services"
+  },
+  {
+   "industry": "Oil and Gas",
+   "sector": "Energy, Utilities & Resources"
+  },
+  {
+   "industry": "Private Equity",
+   "sector": "Financial Services"
+  },
+  {
+   "industry": "Professional Services",
+   "sector": "Health, Public & Services"
+  },
+  {
+   "industry": "Public Sector",
+   "sector": "Health, Public & Services"
+  },
+  {
+   "industry": "Healthcare",
+   "sector": "Health, Public & Services"
+  },
+  {
+   "industry": "High Technology",
+   "sector": "Technology, Media & Telecom"
+  },
+  {
+   "industry": "Industrial Manufacturing",
+   "sector": "Manufacturing & Industrial"
+  },
+  {
+   "industry": "Information Services & Publishing",
+   "sector": "Technology, Media & Telecom"
+  },
+  {
+   "industry": "Insurance",
+   "sector": "Financial Services"
+  },
+  {
+   "industry": "Life Sciences",
+   "sector": "Health, Public & Services"
+  },
+  {
+   "industry": "Logistics & Distribution",
+   "sector": "Consumer & Retail"
+  },
+  {
+   "industry": "Media and Entertainment",
+   "sector": "Technology, Media & Telecom"
+  },
+  {
+   "industry": "Mining",
+   "sector": "Energy, Utilities & Resources"
+  },
+  {
+   "industry": "Retail",
+   "sector": "Consumer & Retail"
+  },
+  {
+   "industry": "Semiconductor",
+   "sector": "Manufacturing & Industrial"
+  },
+  {
+   "industry": "Travel and Hospitality",
+   "sector": "Consumer & Retail"
+  },
+  {
+   "industry": "Utilities",
+   "sector": "Energy, Utilities & Resources"
+  },
+  {
+   "industry": "Waste Management",
+   "sector": "Energy, Utilities & Resources"
+  }
+ ],
+ "offerings": [
+  {
+   "category": "Insights",
+   "name": "Infosys Topaz"
+  },
+  {
+   "category": "Insights",
+   "name": "Applied AI"
+  },
+  {
+   "category": "Insights",
+   "name": "Infosys Generative AI"
+  },
+  {
+   "category": "Insights",
+   "name": "Infosys Sustainability Services"
+  },
+  {
+   "category": "Innovate",
+   "name": "Blockchain"
+  },
+  {
+   "category": "Innovate",
+   "name": "Engineering Services"
+  },
+  {
+   "category": "Innovate",
+   "name": "Internet of Things (IoT)"
+  },
+  {
+   "category": "Assure",
+   "name": "Cyber Security"
+  },
+  {
+   "category": "Assure",
+   "name": "Quality Engineering"
+  },
+  {
+   "category": "Accelerate",
+   "name": "Enterprise Agile DevOps"
+  },
+  {
+   "category": "Accelerate",
+   "name": "API Economy & Microservices"
+  },
+  {
+   "category": "Accelerate",
+   "name": "Application Modernization"
+  },
+  {
+   "category": "Accelerate",
+   "name": "Cloud - Infosys Cobalt"
+  },
+  {
+   "category": "Accelerate",
+   "name": "Digital Process Automation"
+  },
+  {
+   "category": "Accelerate",
+   "name": "Digital Supply Chain"
+  },
+  {
+   "category": "Accelerate",
+   "name": "SAP"
+  },
+  {
+   "category": "Accelerate",
+   "name": "Oracle"
+  },
+  {
+   "category": "Accelerate",
+   "name": "Salesforce"
+  },
+  {
+   "category": "Accelerate",
+   "name": "Infrastructure Services"
+  },
+  {
+   "category": "Accelerate",
+   "name": "Global Capability Center (GCC)"
+  },
+  {
+   "category": "Accelerate",
+   "name": "Energy Transition"
+  },
+  {
+   "category": "Accelerate",
+   "name": "Network Transformation Services"
+  },
+  {
+   "category": "Experience",
+   "name": "Infosys Aster"
+  },
+  {
+   "category": "Experience",
+   "name": "Digital Marketing"
+  },
+  {
+   "category": "Experience",
+   "name": "Digital Commerce"
+  },
+  {
+   "category": "Experience",
+   "name": "Digital Interactions"
+  },
+  {
+   "category": "Experience",
+   "name": "Digital Workplace Services"
+  },
+  {
+   "category": "Experience",
+   "name": "Digital Experience"
+  },
+  {
+   "category": "Experience",
+   "name": "Infosys Metaverse Foundry"
+  },
+  {
+   "category": "Platform",
+   "name": "EdgeVerve"
+  },
+  {
+   "category": "Platform",
+   "name": "Infosys Finacle"
+  },
+  {
+   "category": "Platform",
+   "name": "Infosys Cortex"
+  },
+  {
+   "category": "Platform",
+   "name": "Infosys Meridian"
+  },
+  {
+   "category": "Platform",
+   "name": "Panaya"
+  },
+  {
+   "category": "Platform",
+   "name": "Infosys Equinox"
+  },
+  {
+   "category": "Platform",
+   "name": "Infosys Topaz Fabric"
+  },
+  {
+   "category": "Platform",
+   "name": "Infosys Wingspan"
+  },
+  {
+   "category": "Platform",
+   "name": "Infosys Helix"
+  },
+  {
+   "category": "Platform",
+   "name": "Infosys Polycloud"
+  }
+ ],
+ "founders": [
+  "N. R. Narayana Murthy",
+  "Nandan Nilekani",
+  "N. S. Raghavan",
+  "S. Gopalakrishnan",
+  "S. D. Shibulal",
+  "K. Dinesh",
+  "Ashok Arora"
+ ],
+ "shareholding": {
+  "as_of": "Quarter ended 30 Sep 2026 (BSE/NSE filing, as shown by third-party aggregators)",
+  "note": "Category figures shown are those on which Upstox and Trendlyne agree. Named holders come from Trendlyne only; verify against the filing on bseindia.com / nseindia.com.",
+  "categories": [
+   {
+    "category": "Promoters & promoter group",
+    "percent": 13.9
+   },
+   {
+    "category": "Foreign investors (FII/FPI)",
+    "percent": 27.44
+   },
+   {
+    "category": "Mutual funds",
+    "percent": 22.96
+   }
+  ],
+  "top_holders": [
+   {
+    "holder": "Life Insurance Corporation of India",
+    "group": "Insurance",
+    "percent": 11.8
+   },
+   {
+    "holder": "SBI Mutual Fund",
+    "group": "Mutual fund",
+    "percent": 4.51
+   },
+   {
+    "holder": "ICICI Prudential Mutual Fund",
+    "group": "Mutual fund",
+    "percent": 3.95
+   },
+   {
+    "holder": "National Pension System Trust",
+    "group": "Pension",
+    "percent": 3.38
+   },
+   {
+    "holder": "Nippon Life India Trustee",
+    "group": "Mutual fund",
+    "percent": 2.65
+   },
+   {
+    "holder": "Sudha Gopalakrishnan",
+    "group": "Promoter group",
+    "percent": 2.57
+   },
+   {
+    "holder": "Rohan Murty",
+    "group": "Promoter group",
+    "percent": 1.64
+   },
+   {
+    "holder": "Nandan M. Nilekani",
+    "group": "Promoter group",
+    "percent": 1.1
+   },
+   {
+    "holder": "Akshata Murty",
+    "group": "Promoter group",
+    "percent": 1.05
+   }
+  ],
+  "sources": [
+   "https://upstox.com/stocks/infosys-limited-shareholding/",
+   "https://trendlyne.com/equity/share-holding/630/INFY/latest/infosys-ltd/"
+  ]
+ },
+ "former_executives": [
+  {
+   "name": "Nilanjan Roy",
+   "designation": "Chief Financial Officer",
+   "period": "Mar 2019 - Mar 2024",
+   "note": "Stepped down to pursue personal aspirations; succeeded by Jayesh Sanghrajka",
+   "source": "https://moneylife.in/article/infosys-loses-another-highlevel-executive-as-cfo-nilanjan-roy-resigns/72835.html"
+  },
+  {
+   "name": "U.B. Pravin Rao",
+   "designation": "Chief Operating Officer and Whole-time Director",
+   "period": "listed in FY2019 annual report",
+   "note": "Infosys's current Executive Committee lists no COO or CTO",
+   "source": "https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/ar-2019/pdf/board-and-committees.pdf"
+  },
+  {
+   "name": "Mohit Joshi",
+   "designation": "President",
+   "period": "until early 2023",
+   "note": "Left to become CEO of Tech Mahindra",
+   "source": "https://moneylife.in/article/infosys-loses-another-highlevel-executive-as-cfo-nilanjan-roy-resigns/72835.html"
+  },
+  {
+   "name": "Ravi Kumar S",
+   "designation": "President",
+   "period": "until early 2023",
+   "note": "Left to become CEO of Cognizant",
+   "source": "https://moneylife.in/article/infosys-loses-another-highlevel-executive-as-cfo-nilanjan-roy-resigns/72835.html"
+  }
+ ],
+ "issues": [
+  {
+   "entity_type": "people",
+   "entity": "Salil Parekh",
+   "issue": "LinkedIn profile URL not verified - left blank rather than guessed (a LinkedIn search link is provided instead)",
+   "severity": "missing"
+  },
+  {
+   "entity_type": "people",
+   "entity": "Ashiss Kumar Dash",
+   "issue": "LinkedIn profile URL not verified - left blank rather than guessed (a LinkedIn search link is provided instead)",
+   "severity": "missing"
+  },
+  {
+   "entity_type": "people",
+   "entity": "Anand Swaminathan",
+   "issue": "no public bio collected",
+   "severity": "missing"
+  },
+  {
+   "entity_type": "people",
+   "entity": "Anand Swaminathan",
+   "issue": "LinkedIn profile URL not verified - left blank rather than guessed (a LinkedIn search link is provided instead)",
+   "severity": "missing"
+  },
+  {
+   "entity_type": "people",
+   "entity": "Arun Hoskere",
+   "issue": "no public bio collected",
+   "severity": "missing"
+  },
+  {
+   "entity_type": "people",
+   "entity": "Arun Hoskere",
+   "issue": "LinkedIn profile URL not verified - left blank rather than guessed (a LinkedIn search link is provided instead)",
+   "severity": "missing"
+  },
+  {
+   "entity_type": "people",
+   "entity": "Dennis Gada",
+   "issue": "LinkedIn profile URL not verified - left blank rather than guessed (a LinkedIn search link is provided instead)",
+   "severity": "missing"
+  },
+  {
+   "entity_type": "people",
+   "entity": "Dinesh Rao",
+   "issue": "no public bio collected",
+   "severity": "missing"
+  },
+  {
+   "entity_type": "people",
+   "entity": "Dinesh Rao",
+   "issue": "LinkedIn profile URL not verified - left blank rather than guessed (a LinkedIn search link is provided instead)",
+   "severity": "missing"
+  },
+  {
+   "entity_type": "people",
+   "entity": "Inderpreet Sawhney",
+   "issue": "LinkedIn profile URL not verified - left blank rather than guessed (a LinkedIn search link is provided instead)",
+   "severity": "missing"
+  },
+  {
+   "entity_type": "people",
+   "entity": "Jasmeet Singh",
+   "issue": "no public bio collected",
+   "severity": "missing"
+  },
+  {
+   "entity_type": "people",
+   "entity": "Jasmeet Singh",
+   "issue": "LinkedIn profile URL not verified - left blank rather than guessed (a LinkedIn search link is provided instead)",
+   "severity": "missing"
+  },
+  {
+   "entity_type": "people",
+   "entity": "Jayesh Sanghrajka",
+   "issue": "LinkedIn profile URL not verified - left blank rather than guessed (a LinkedIn search link is provided instead)",
+   "severity": "missing"
+  },
+  {
+   "entity_type": "people",
+   "entity": "Karmesh Vaswani",
+   "issue": "LinkedIn profile URL not verified - left blank rather than guessed (a LinkedIn search link is provided instead)",
+   "severity": "missing"
+  },
+  {
+   "entity_type": "people",
+   "entity": "Mitrankur (Mit) Majumdar",
+   "issue": "no public bio collected",
+   "severity": "missing"
+  },
+  {
+   "entity_type": "people",
+   "entity": "Mitrankur (Mit) Majumdar",
+   "issue": "LinkedIn profile URL not verified - left blank rather than guessed (a LinkedIn search link is provided instead)",
+   "severity": "missing"
+  },
+  {
+   "entity_type": "people",
+   "entity": "Satish H. C.",
+   "issue": "no public bio collected",
+   "severity": "missing"
+  },
+  {
+   "entity_type": "people",
+   "entity": "Satish H. C.",
+   "issue": "LinkedIn profile URL not verified - left blank rather than guessed (a LinkedIn search link is provided instead)",
+   "severity": "missing"
+  },
+  {
+   "entity_type": "people",
+   "entity": "Shaji Mathew",
+   "issue": "LinkedIn profile URL not verified - left blank rather than guessed (a LinkedIn search link is provided instead)",
+   "severity": "missing"
+  },
+  {
+   "entity_type": "people",
+   "entity": "Sumit Virmani",
+   "issue": "LinkedIn profile URL not verified - left blank rather than guessed (a LinkedIn search link is provided instead)",
+   "severity": "missing"
+  },
+  {
+   "entity_type": "people",
+   "entity": "Nandan M. Nilekani",
+   "issue": "LinkedIn profile URL not verified - left blank rather than guessed (a LinkedIn search link is provided instead)",
+   "severity": "missing"
+  },
+  {
+   "entity_type": "people",
+   "entity": "Nitin Paranjpe",
+   "issue": "LinkedIn profile URL not verified - left blank rather than guessed (a LinkedIn search link is provided instead)",
+   "severity": "missing"
+  },
+  {
+   "entity_type": "people",
+   "entity": "D. Sundaram",
+   "issue": "LinkedIn profile URL not verified - left blank rather than guessed (a LinkedIn search link is provided instead)",
+   "severity": "missing"
+  },
+  {
+   "entity_type": "people",
+   "entity": "Bobby Parikh",
+   "issue": "LinkedIn profile URL not verified - left blank rather than guessed (a LinkedIn search link is provided instead)",
+   "severity": "missing"
+  },
+  {
+   "entity_type": "people",
+   "entity": "Chitra Nayak",
+   "issue": "no public bio collected",
+   "severity": "missing"
+  },
+  {
+   "entity_type": "people",
+   "entity": "Chitra Nayak",
+   "issue": "LinkedIn profile URL not verified - left blank rather than guessed (a LinkedIn search link is provided instead)",
+   "severity": "missing"
+  },
+  {
+   "entity_type": "people",
+   "entity": "Govind Iyer",
+   "issue": "no public bio collected",
+   "severity": "missing"
+  },
+  {
+   "entity_type": "people",
+   "entity": "Govind Iyer",
+   "issue": "LinkedIn profile URL not verified - left blank rather than guessed (a LinkedIn search link is provided instead)",
+   "severity": "missing"
+  },
+  {
+   "entity_type": "people",
+   "entity": "Helene Auriol Potier",
+   "issue": "no public bio collected",
+   "severity": "missing"
+  },
+  {
+   "entity_type": "people",
+   "entity": "Helene Auriol Potier",
+   "issue": "LinkedIn profile URL not verified - left blank rather than guessed (a LinkedIn search link is provided instead)",
+   "severity": "missing"
+  },
+  {
+   "entity_type": "people",
+   "entity": "Diane Enberg Jurgens",
+   "issue": "no public bio collected",
+   "severity": "missing"
+  },
+  {
+   "entity_type": "people",
+   "entity": "Diane Enberg Jurgens",
+   "issue": "LinkedIn profile URL not verified - left blank rather than guessed (a LinkedIn search link is provided instead)",
+   "severity": "missing"
+  },
+  {
+   "entity_type": "company",
+   "entity": "Investors",
+   "issue": "Shareholding pattern (Sep 2026) taken from Upstox/Trendlyne; named holders are single-source - verify on BSE/NSE filing",
+   "severity": "info"
+  },
+  {
+   "entity_type": "company",
+   "entity": "CTO / COO",
+   "issue": "No CTO or COO on the current Executive Committee (checked official page)",
+   "severity": "info"
+  }
+ ],
+ "log": [
+  {
+   "section": "committee",
+   "url": "https://www.infosys.com/about/management-profiles/executive-committee.html",
+   "mode": "snapshot",
+   "note": "ProxyError",
+   "records": 14,
+   "timestamp": "2026-12-06 14:07:56"
+  },
+  {
+   "section": "board",
+   "url": "https://www.infosys.com/about/management-profiles.html",
+   "mode": "snapshot",
+   "note": "ProxyError",
+   "records": 10,
+   "timestamp": "2026-12-06 14:08:06"
+  },
+  {
+   "section": "subsidiaries",
+   "url": "https://www.infosys.com/about/subsidiaries.html",
+   "mode": "snapshot",
+   "note": "ProxyError",
+   "records": 14,
+   "timestamp": "2026-12-06 14:08:16"
+  },
+  {
+   "section": "locations",
+   "url": "https://www.infosys.com/about/management-profiles.html",
+   "mode": "snapshot",
+   "note": "ProxyError",
+   "records": 49,
+   "timestamp": "2026-12-06 14:08:26"
+  },
+  {
+   "section": "partners/offerings/industries",
+   "url": "https://www.infosys.com/about/alliances.html",
+   "mode": "snapshot",
+   "note": "curated from official pages / SEC filings",
+   "records": 78,
+   "timestamp": "2026-12-06 14:08:26"
+  }
+ ],
+ "completeness": {
+  "people_with_bio_pct": 54.5,
+  "people_with_linkedin_pct": 0.0,
+  "subsidiaries_with_country_pct": 100.0
+ },
+ "sources": {
+  "board": "https://www.infosys.com/about/management-profiles.html",
+  "committee": "https://www.infosys.com/about/management-profiles/executive-committee.html",
+  "subsidiaries": "https://www.infosys.com/about/subsidiaries.html",
+  "alliances": "https://www.infosys.com/about/alliances.html",
+  "press_ceo": "https://www.infosys.com/newsroom/press-releases/2026/board-appoints-ceo-designate.html",
+  "q2fy27": "https://www.business-standard.com/companies/quarterly-results/infosys-q2-results-net-profit-rises-6-2-to-7-823-cr-revenue-up-10-2-126102300941_1.html",
+  "headcount": "https://www.deccanherald.com/amp/story/business/companies/infosys-hires-4480-employees-in-q2fy27-4193101",
+  "cfo_press": "https://www.infosys.com/newsroom/press-releases/2023/appoints-chief-financial-officer.html",
+  "form20f": "https://www.sec.gov/Archives/edgar/data/1067491/000095017024076649/Financial_Report.xlsx",
+  "shareholding_upstox": "https://upstox.com/stocks/infosys-limited-shareholding/",
+  "shareholding_trendlyne": "https://trendlyne.com/equity/share-holding/630/INFY/latest/infosys-ltd/"
+ }
+}

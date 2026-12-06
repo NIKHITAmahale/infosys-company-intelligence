@@ -1,0 +1,7 @@
+numpy<2
+requests
+beautifulsoup4
+pandas
+openpyxl
+matplotlib
+jupyter
