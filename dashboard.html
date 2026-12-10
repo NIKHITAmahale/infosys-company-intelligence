@@ -64,52 +64,52 @@ const SL=[ // slicers per page
 const NAMES=['Company Overview','Leadership','Subsidiaries & Partners','Global Presence','Data Quality'];
 const NAV=[[146,98],[143,107],[142,132],[142,132],[142,132]];
 function lvl(p,key){return tally(p,x=>x[key])}
-function insights(items,x,y,w,h,t){return{x,y,w,h,html:`<div class="ins"><h2>💡 ${t}</h2><ul>${items.map(i=>`<li>${i}</li>`).join('')}</ul></div>`,ins:1}}
+function insights(items,x,y,w,h,t){return{x,y,w,h,html:`<div class="ins"><h2>${t}</h2><ul>${items.map(i=>`<li>${i}</li>`).join('')}</ul></div>`,ins:1}}
 /* ---------- page definitions: x,y,w,h taken from the Power BI report layout ---------- */
 function build(){const p=fp(),V=[],card=(x,y,w,h,v,l)=>V.push({x,y,w,h,kpi:[v,l]}),ch=(x,y,w,h,t,fn)=>V.push({x,y,w,h,t,fn});
  const pbody=(a)=>tally(a.flatMap(q=>q.bl),x=>x),tbl=()=>table(['Name','Designation','Function','Level'],p.map(q=>[q.name,q.designation,q.function,q.level]),{click:1});
  if(page==0){const top=tally(P,q=>q.function)[0],bp=pctOf(P.filter(q=>q.bio).length,P.length);rowSrc=p;
   [[36,342,Rs(K.revenue_inr_crore),'Quarterly Revenue'],[405,322,F(K.headcount),'Employees'],[761,354,Rs(K.net_profit_inr_crore),'Net Profit'],[1149,352,K.operating_margin_pct.toFixed(1)+'%','Operating Margin'],[1530,354,K.ai_revenue_share_pct+'%','AI Share of Revenue']].forEach(c=>card(c[0],278,c[1],117,c[2],c[3]));
-  ch(29,416,448,324,'📊 Leaders by Level',(w,h)=>column(['C-Suite','EVP','Board'].map(k=>[k,p.filter(q=>q.level==k).length]),w,h,{key:'level',sel:sel.level}));
-  ch(492,416,470,324,'📈 Offerings by Category',(w,h)=>area(tally(D.offerings,o=>o.category),w,h));
-  ch(977,416,429,324,'🥧 Partners by Category',(w,h)=>donut(tally(D.partners,x=>x.category),w,h));
-  ch(1422,416,477,324,'🏆 Leaders by Function',(w,h)=>bar(tally(p,q=>q.function).slice(0,8),w,h,{key:'function',sel:sel.function}));
-  ch(29,764,690,307,'🎯 Leadership Overview',()=>tbl());
-  ch(735,764,562,307,'🌍 Subsidiaries by Country',(w,h)=>donut(tally(D.subsidiaries,s=>s.country),w,h,{pie:1}));
-  V.push(insights([`🥇 ${top[0]} is the largest function (${top[1]} leaders).`,`💰 Q2 FY27 revenue ${Rs(K.revenue_inr_crore)}, profit ${Rs(K.net_profit_inr_crore)}.`,`📄 ${bp}% of leaders have a public bio on infosys.com.`,`🌐 ${D.locations.length} countries, ${D.subsidiaries.length} subsidiaries, ${D.partners.length} partners.`],1313,765,586,307,'Key Insights'))}
+  ch(29,416,448,324,'Leaders by Level',(w,h)=>column(['C-Suite','EVP','Board'].map(k=>[k,p.filter(q=>q.level==k).length]),w,h,{key:'level',sel:sel.level}));
+  ch(492,416,470,324,'Offerings by Category',(w,h)=>area(tally(D.offerings,o=>o.category),w,h));
+  ch(977,416,429,324,'Partners by Category',(w,h)=>donut(tally(D.partners,x=>x.category),w,h));
+  ch(1422,416,477,324,'Leaders by Function',(w,h)=>bar(tally(p,q=>q.function).slice(0,8),w,h,{key:'function',sel:sel.function}));
+  ch(29,764,690,307,'Leadership Overview',()=>tbl());
+  ch(735,764,562,307,'Subsidiaries by Country',(w,h)=>donut(tally(D.subsidiaries,s=>s.country),w,h,{pie:1}));
+  V.push(insights([`Net profit was about 16% of quarterly revenue, with a 21.0% operating margin.`,`The US (6) and India (4) account for 10 of the 14 subsidiaries.`,`Accelerate (13) and Platform (10) make up most of the 39 offerings.`,`Only 12 of 22 leaders have a bio collected, so read profile details with care.`],1313,765,586,307,'Notes'))}
  if(page==1){rowSrc=p;const cs=p.filter(q=>q.level=='C-Suite').length,b=pctOf(p.filter(q=>q.bio).length,p.length);
   [[37,343,F(p.length),'Total Leaders'],[397,323,F(p.filter(q=>q.bl.includes('Executive Committee')).length),'Executive Committee'],[732,339,F(p.filter(q=>q.bl.includes('Board of Directors')).length),'Board Members'],[1086,351,F(cs),'C-Suite Leaders'],[1453,354,b+'%','Public Bio Available']].forEach(c=>card(c[0],273,c[1],129,c[2],c[3]));
-  ch(26,426,440,314,'📊 Leaders by Level',(w,h)=>column(['C-Suite','EVP','Board'].map(k=>[k,p.filter(q=>q.level==k).length]),w,h,{key:'level',sel:sel.level}));
-  ch(479,424,399,316,'🥧 Leaders by Body',(w,h)=>donut(pbody(p),w,h,{key:'body',sel:sel.body}));
-  ch(893,426,496,314,'📥 Public Bios by Level',(w,h)=>column(['C-Suite','EVP','Board'].map(k=>[k,p.filter(q=>q.level==k&&q.bio).length]),w,h,{color:'#744EC2'}));
-  ch(1407,426,493,314,'🏆 Leaders by Function',(w,h)=>bar(tally(p,q=>q.function).slice(0,8),w,h,{key:'function',sel:sel.function}));
-  ch(39,757,936,308,'📋 Leadership Summary',()=>table(['Name','Designation','Function','Level','Body','Bio'],p.map(q=>[q.name,q.designation,q.function,q.level,q.bl.map(b=>b=='Board of Directors'?'Board':'ExCom').join(' + '),bio(q)]),{click:1}));
-  const t=tally(p,q=>q.function)[0]||['-',0];V.push(insights([`⭐ ${p.length} leaders match the current filters.`,`🏢 Largest function: ${t[0]} (${t[1]}).`,`🧑‍💼 ${p.filter(q=>q.is_founder).length} co-founder on the board: ${p.filter(q=>q.is_founder).map(q=>q.name).join(', ')||'none in selection'}.`,`🔗 LinkedIn URLs unverified; search links given.`],1006,757,864,308,'Leadership Insights'))}
+  ch(26,426,440,314,'Leaders by Level',(w,h)=>column(['C-Suite','EVP','Board'].map(k=>[k,p.filter(q=>q.level==k).length]),w,h,{key:'level',sel:sel.level}));
+  ch(479,424,399,316,'Leaders by Body',(w,h)=>donut(pbody(p),w,h,{key:'body',sel:sel.body}));
+  ch(893,426,496,314,'Public Bios by Level',(w,h)=>column(['C-Suite','EVP','Board'].map(k=>[k,p.filter(q=>q.level==k&&q.bio).length]),w,h,{color:'#744EC2'}));
+  ch(1407,426,493,314,'Leaders by Function',(w,h)=>bar(tally(p,q=>q.function).slice(0,8),w,h,{key:'function',sel:sel.function}));
+  ch(39,757,936,308,'Leadership Summary',()=>table(['Name','Designation','Function','Level','Body','Bio'],p.map(q=>[q.name,q.designation,q.function,q.level,q.bl.map(b=>b=='Board of Directors'?'Board':'ExCom').join(' + '),bio(q)]),{click:1}));
+  const t=tally(p,q=>q.function)[0]||['-',0];V.push(insights([`${p.length} leaders match the current filters.`,`Largest function: ${t[0]} (${t[1]}).`,`${p.filter(q=>q.is_founder).length} co-founder on the board: ${p.filter(q=>q.is_founder).map(q=>q.name).join(', ')||'none in selection'}.`,`LinkedIn URLs unverified; search links given.`],1006,757,864,308,'Leadership notes'))}
  if(page==2){const sb=D.subsidiaries.filter(s=>!sel.country||s.country==sel.country),pt=D.partners.filter(x=>!sel.pcat||x.category==sel.pcat);
   const rows=[...(sel.etype&&sel.etype!='Subsidiary'?[]:sb.map(s=>[s.name,'Subsidiary',s.country+' · '+s.type])),...(sel.etype&&sel.etype!='Partner'?[]:pt.map(x=>[x.name,'Partner',x.category+' · '+x.detail])),...(sel.etype&&sel.etype!='Key person'?[]:P.map(q=>[q.name,'Key person',q.designation])),...(sel.etype&&sel.etype!='Former executive'?[]:D.former_executives.map(q=>[q.name,'Former executive',q.designation+' · '+q.period]))];rowSrc=[];
   [[36,342,sb.length,'Subsidiaries'],[392,322,pt.length,'Technology Partners'],[727,354,new Set(sb.map(s=>s.country)).size,'Countries (Subsidiaries)'],[1094,352,new Set(pt.map(x=>x.category)).size,'Partner Categories'],[1462,354,P.length,'Key People Linked']].forEach(c=>card(c[0],311,c[1],112,c[2],c[3]));
-  ch(36,441,541,309,'🏢 Subsidiaries by Country',(w,h)=>bar(tally(sb,s=>s.country),w,h,{key:'country',sel:sel.country}));
-  ch(589,443,620,307,'🤝 Partners by Category',(w,h)=>bar(tally(pt,x=>x.category),w,h,{key:'pcat',sel:sel.pcat}));
-  ch(1221,441,671,618,'🕸️ Company Network',()=>table(['Entity','Relationship','Detail'],rows));
-  ch(38,770,539,289,'🥧 Relationship Mix',(w,h)=>donut([['Subsidiaries',sb.length],['Partners',pt.length],['Key people',P.length],['Former executives',D.former_executives.length]].filter(x=>x[1]),w,h));
-  ch(590,771,621,290,'💼 Top Shareholders (% of equity)',(w,h)=>bar(D.shareholding.top_holders.slice(0,7).map(x=>[x.holder,x.percent]),w,h,{color:'#118DFF'}))}
+  ch(36,441,541,309,'Subsidiaries by Country',(w,h)=>bar(tally(sb,s=>s.country),w,h,{key:'country',sel:sel.country}));
+  ch(589,443,620,307,'Partners by Category',(w,h)=>bar(tally(pt,x=>x.category),w,h,{key:'pcat',sel:sel.pcat}));
+  ch(1221,441,671,618,'Company Network',()=>table(['Entity','Relationship','Detail'],rows));
+  ch(38,770,539,289,'Relationship Mix',(w,h)=>donut([['Subsidiaries',sb.length],['Partners',pt.length],['Key people',P.length],['Former executives',D.former_executives.length]].filter(x=>x[1]),w,h));
+  ch(590,771,621,290,'Top Shareholders (% of equity)',(w,h)=>bar(D.shareholding.top_holders.slice(0,7).map(x=>[x.holder,x.percent]),w,h,{color:'#118DFF'}))}
  if(page==3){const lc=D.locations.filter(l=>!sel.region||l.region==sel.region),ind=D.industries.filter(i=>!sel.sector||i.sector==sel.sector),of=D.offerings.filter(o=>!sel.ocat||o.category==sel.ocat);rowSrc=[];
   [[36,342,lc.length,'Countries Listed'],[392,322,new Set(lc.map(l=>l.region)).size,'Regions'],[727,354,C.headquarters.split(',')[0],'Headquarters'],[1094,352,ind.length,'Industries Served'],[1462,354,of.length,'Services & Platforms']].forEach(c=>card(c[0],311,c[1],152,c[2],c[3]));
-  ch(36,492,593,559,'🌍 Countries by Region',(w,h)=>column(tally(lc,l=>l.region),w,h,{key:'region',sel:sel.region,color:'#118DFF'}));
-  ch(660,491,596,298,'🏭 Industries by Sector',(w,h)=>bar(tally(ind,i=>i.sector),w,h,{key:'sector',sel:sel.sector}));
-  ch(1272,492,618,298,'🧩 Offerings by Category',(w,h)=>area(tally(of,o=>o.category),w,h,{line:1}));
-  ch(660,808,597,258,'📈 Cumulative Countries by Region',(w,h)=>area(cum(tally(lc,l=>l.region)),w,h));
-  ch(1272,808,618,258,'📈 Cumulative Industries by Sector',(w,h)=>area(cum(tally(ind,i=>i.sector)),w,h))}
+  ch(36,492,593,559,'Countries by Region',(w,h)=>column(tally(lc,l=>l.region),w,h,{key:'region',sel:sel.region,color:'#118DFF'}));
+  ch(660,491,596,298,'Industries by Sector',(w,h)=>bar(tally(ind,i=>i.sector),w,h,{key:'sector',sel:sel.sector}));
+  ch(1272,492,618,298,'Offerings by Category',(w,h)=>area(tally(of,o=>o.category),w,h,{line:1}));
+  ch(660,808,597,258,'Cumulative Countries by Region',(w,h)=>area(cum(tally(lc,l=>l.region)),w,h));
+  ch(1272,808,618,258,'Cumulative Industries by Sector',(w,h)=>area(cum(tally(ind,i=>i.sector)),w,h))}
  if(page==4){const is=iss.filter(i=>(!sel.sev||i.severity==sel.sev)&&(!sel.ent||i.entity_type==sel.ent)&&(!sel.itype||i.itype==sel.itype)),cp=D.completeness,rec=P.length+D.subsidiaries.length+D.partners.length+D.locations.length+D.industries.length+D.offerings.length;rowSrc=[];
   [[27,349,F(rec),'Records Collected'],[392,322,F(is.length),'Issues Flagged'],[726,355,F(is.filter(i=>i.severity=='missing').length),'Missing Items'],[1095,353,cp.people_with_bio_pct+'%','Leaders With Bio'],[1461,355,Object.keys(D.sources).length,'Sources Used']].forEach(c=>card(c[0],311,c[1],117,c[2],c[3]));
-  ch(27,443,570,309,'🧾 Issues by Entity Type',(w,h)=>bar(tally(is,i=>i.entity_type),w,h,{key:'ent',sel:sel.ent}));
-  ch(620,443,566,309,'📥 Records per Collection Step',(w,h)=>bar(D.log.map(l=>[({committee:'Executive Committee',board:'Board of Directors',subsidiaries:'Subsidiaries',locations:'Countries'})[l.section]||cap(l.section.replace(/\//g,', ')),l.records]),w,h,{color:'#118DFF'}));
-  ch(1202,444,689,613,'📋 Data Quality Issues',()=>table(['Entity','Issue','Severity'],is.map(i=>[i.entity,i.issue.replace(/ - left blank.*/,'').replace(/\(.*\)/,''),i.severity])));
-  ch(27,767,570,290,'✅ Field Completeness (%)',(w,h)=>column([['Subsidiary country',cp.subsidiaries_with_country_pct],['Leader bio',cp.people_with_bio_pct],['Leader LinkedIn',cp.people_with_linkedin_pct]],w,h,{color:'#1AAB40',fmt:v=>v+'%',top:100}));
-  ch(620,767,566,290,'🥧 Issues by Type',(w,h)=>donut(tally(is,i=>i.itype),w,h,{key:'itype',sel:sel.itype}))}
+  ch(27,443,570,309,'Issues by Entity Type',(w,h)=>bar(tally(is,i=>i.entity_type),w,h,{key:'ent',sel:sel.ent}));
+  ch(620,443,566,309,'Records per Collection Step',(w,h)=>bar(D.log.map(l=>[({committee:'Executive Committee',board:'Board of Directors',subsidiaries:'Subsidiaries',locations:'Countries'})[l.section]||cap(l.section.replace(/\//g,', ')),l.records]),w,h,{color:'#118DFF'}));
+  ch(1202,444,689,613,'Data Quality Issues',()=>table(['Entity','Issue','Severity'],is.map(i=>[i.entity,i.issue.replace(/ - left blank.*/,'').replace(/\(.*\)/,''),i.severity])));
+  ch(27,767,570,290,'Field Completeness (%)',(w,h)=>column([['Subsidiary country',cp.subsidiaries_with_country_pct],['Leader bio',cp.people_with_bio_pct],['Leader LinkedIn',cp.people_with_linkedin_pct]],w,h,{color:'#1AAB40',fmt:v=>v+'%',top:100}));
+  ch(620,767,566,290,'Issues by Type',(w,h)=>donut(tally(is,i=>i.itype),w,h,{key:'itype',sel:sel.itype}))}
  return V}
 /* ---------- render ---------- */
-function render(){let h=`<div class="abs" style="left:22px;top:16px;width:850px;height:109px"><div class="ttl">Infosys Company Intelligence Analysis</div><div class="sub">Collect · Analyze · Visualize</div></div>`;
+function render(){let h=`<div class="abs" style="left:22px;top:16px;width:850px;height:109px"><div class="ttl">Infosys Company Intelligence Analysis</div><div class="sub">Leadership, business network and data quality, Q2 FY27</div></div>`;
  [924,1250,1574].forEach((x,i)=>{const s=SL[page][i],o=s.o();h+=`<div class="abs sl" style="left:${x}px;top:16px;width:312px;height:109px"><h4>${s.l}</h4><div class="dd" data-dd="${s.k}"><span>${esc(sel[s.k]||'All')}</span><i>▾</i></div>${openDD==s.k?`<div class="list"><div data-pick="${s.k}" data-v="" class="${sel[s.k]?'':'on'}">All</div>${o.map(v=>`<div data-pick="${s.k}" data-v="${esc(v)}" class="${sel[s.k]==v?'on':''}">${esc(v)}</div>`).join('')}</div>`:''}</div>`});
  const[ny,nh]=NAV[page];h+=`<div class="abs nav" style="left:22px;top:${ny}px;width:1876px;height:${nh}px">${NAMES.map((n,i)=>`<a href="#p${i+1}" class="${i==page?'on':''}">${esc(n)}</a>`).join('')}</div>`;
  build().forEach(v=>{const st=`left:${v.x}px;top:${v.y}px;width:${v.w}px;height:${v.h}px`;
@@ -130,4 +130,81 @@ function person(p){$('#dlg').innerHTML=`<h3>${esc(p.name)}</h3><div class="mut">
 $('#dlg').onclick=e=>e.target==$('#dlg')&&$('#dlg').close();
 function route(){const m=/#p([1-5])/.exec(location.hash);page=m?+m[1]-1:0;openDD=null;render()}
 addEventListener('hashchange',route);route();
-</script></body></html>
+</script><style>
+.kpi,.vc{transition:transform .18s,box-shadow .18s}
+.kpi:hover,.vc:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(15,42,82,.18)}
+.kpi[data-k]{border:3px dashed #2A78D6}.kpi.act{background:#2A78D6;border-style:solid}.kpi.act b,.kpi.act span{color:#fff}
+svg rect,svg path,svg circle{transition:filter .15s}svg [data-tip]:hover{filter:brightness(1.18) drop-shadow(0 3px 5px rgba(0,0,0,.3))}
+.anim svg g>rect{transform-box:fill-box;animation:grow .7s ease-out}
+.anim svg:has(path){animation:fade .8s}
+@keyframes grow{from{transform:scale(0)}}@keyframes fade{from{opacity:0}}
+#tip{position:fixed;pointer-events:none;background:#0F2A52;color:#fff;padding:7px 11px;border-radius:6px;font-size:13px;font-weight:600;display:none;z-index:99;max-width:280px}
+#chips{position:absolute;left:350px;top:80px;width:560px;display:flex;gap:6px;overflow-x:auto;white-space:nowrap}
+#chips button{border:0;border-radius:20px;padding:6px 12px;background:#D6E4F7;color:#0F2A52;font:700 15px 'Segoe UI',sans-serif;cursor:pointer}
+#chips .rs{background:#D64550;color:#fff}
+.find{float:right;font:600 15px 'Segoe UI',sans-serif;padding:3px 10px;border:1px solid #8A8886;border-radius:6px;width:190px}
+th{cursor:pointer;user-select:none}th:hover{background:#D6E4F7}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<style>.kpi:hover,.vc:hover{transform:none;box-shadow:none}.anim svg g>rect,.anim svg:has(path){animation:none}.ins li{font-weight:400}.ins h2{font-size:24px}</style><div id="tip"></div>
+<script>
+(()=>{
+const base=render,tip=$('#tip'),cv=$('#canvas');let last='';
+render=function(){
+  base();
+  const sig=page+JSON.stringify(sel),fresh=sig!==last;last=sig;
+  cv.classList.toggle('anim',fresh);
+  cv.querySelectorAll('svg title').forEach(t=>{t.parentNode.dataset.tip=t.textContent;t.remove()});
+  const on=SL[page].filter(s=>sel[s.k]);
+  if(on.length)cv.insertAdjacentHTML('beforeend','<div id="chips">'+on.map(s=>`<button data-clear="${s.k}">${esc(sel[s.k])} ✕</button>`).join('')+'<button class="rs" data-clear="*">Reset all</button></div>');
+  const map={'Executive Committee':['body','Executive Committee'],'Board Members':['body','Board of Directors'],'C-Suite Leaders':['level','C-Suite']};
+  cv.querySelectorAll('.kpi').forEach(c=>{
+    const m=page==1&&map[c.querySelector('span').textContent];
+    if(m){c.dataset.k=m[0];c.dataset.v=m[1];c.title='Click to filter';c.classList.toggle('act',sel[m[0]]==m[1])}
+    
+  });
+  cv.querySelectorAll('.vc').forEach(v=>{
+    if(v.querySelector('table'))v.querySelector('h3').insertAdjacentHTML('beforeend','<input class="find" placeholder="Search table" aria-label="Search table">');
+  });
+};
+function count(el){
+  const full=el.textContent,m=full.match(/\d[\d,]*(\.\d+)?/);if(!m)return;
+  const end=+m[0].replace(/,/g,''),d=m[1]?m[1].length-1:0,t0=performance.now();
+  const step=t=>{const p=Math.max(0,Math.min(1,(t-t0)/800));
+    el.textContent=p<1?full.replace(m[0],(end*p).toLocaleString('en-IN',{minimumFractionDigits:d,maximumFractionDigits:d})):full;
+    if(p<1)requestAnimationFrame(step)};
+  requestAnimationFrame(step);
+}
+cv.addEventListener('click',e=>{
+  const c=e.target.closest('[data-clear]'),th=e.target.closest('th');
+  tip.style.display='none';
+  if(c){const k=c.dataset.clear;SL[page].forEach(s=>{if(k=='*'||k==s.k)sel[s.k]=null});render()}
+  if(th){const tb=th.closest('table'),i=th.cellIndex,dir=th.dataset.dir=='1'?-1:1;
+    tb.querySelectorAll('th').forEach(h=>{delete h.dataset.dir;h.textContent=h.textContent.replace(/ [▲▼]$/,'')});
+    th.dataset.dir=dir;th.textContent+=dir>0?' ▲':' ▼';
+    [...tb.rows].slice(1).sort((a,b)=>dir*(a.cells[i]?.textContent||'').localeCompare(b.cells[i]?.textContent||'',undefined,{numeric:true})).forEach(r=>r.parentNode.appendChild(r))}
+});
+cv.addEventListener('input',e=>{
+  if(!e.target.matches('.find'))return;
+  const q=e.target.value.toLowerCase();
+  [...e.target.closest('.vc').querySelector('table').rows].slice(1).forEach(r=>r.hidden=!r.textContent.toLowerCase().includes(q));
+});
+cv.addEventListener('mousemove',e=>{
+  const el=e.target.closest('[data-tip]');
+  if(!el){tip.style.display='none';return}
+  tip.textContent=el.dataset.tip+(el.closest('[data-k]')?' (click to filter)':'');
+  tip.style.display='block';
+  tip.style.left=Math.min(e.clientX+14,innerWidth-tip.offsetWidth-8)+'px';
+  tip.style.top=(e.clientY+14)+'px';
+});
+cv.addEventListener('mouseleave',()=>tip.style.display='none');
+addEventListener('keydown',e=>{
+  if(e.target.matches('input')||$('#dlg').open)return;
+  if(e.key=='ArrowRight')location.hash='p'+((page+1)%5+1);
+  if(e.key=='ArrowLeft')location.hash='p'+((page+4)%5+1);
+  if(e.key=='Escape'&&openDD){openDD=null;render()}
+});
+render();
+})();
+</script>
+</body></html>
